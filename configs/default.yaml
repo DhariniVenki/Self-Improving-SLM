@@ -73,8 +73,9 @@ train:
   target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
   learning_rate: 5.0e-4       # task 18: best of the 12-setting grid on heldout (results/D_tune)
   epochs: 2
-  batch_size: 4             # 8 needs about 12 GB for the logits alone at long prompts
-  grad_accum: 4             # effective batch 16
+  batch_size: 2             # 4 ran out of memory on a T4 with Run C's long failing samples
+  grad_accum: 8             # effective batch 16, as before; the loss is averaged over all
+                            # tokens of the 16 examples, so the update doesn't change
   warmup_ratio: 0.05
   max_length: 1024          # prompt + response tokens
 

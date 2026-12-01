@@ -72,6 +72,10 @@ def train_lora(examples: list[dict], cfg: dict, out_dir: str | Path, learning_ra
 
     Returns training info: settings, time, peak GPU memory and losses.
     """
+    import os
+
+    # Lets PyTorch reuse fragmented GPU memory; set before CUDA starts.
+    os.environ.setdefault("PYTORCH_CUDA_ALLOC_CONF", "expandable_segments:True")
     import torch
 
     _hide_old_torchao()
