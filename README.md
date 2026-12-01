@@ -150,4 +150,13 @@ test later). `--output-dir` writes somewhere else instead, such as Drive.
   from solved problems, and a lower learning rate. The 6 candidates, listed in
   `configs/default.yaml`, are compared on heldout only; the chosen one is saved
   in `results/fixes/selection.json` before it is scored on test, then compared
-  with A and B over 3 repeats each.
+  with A and B over 3 repeats each. Chosen: `B32_weighted_lr0.0005` (now on main).
+- **Final experiments** (`notebooks/final_experiments_colab.ipynb`). Three
+  rounds each of B and C with the chosen fix (`rounds:` in the config). Round k
+  samples from round k-1's model and trains a new LoRA on the base model; C uses
+  the same samples and caps as B but keeps failing ones. One round per run is
+  chosen on heldout (`scripts/final_report.py select`), then the chosen rounds
+  and D get 2 more training seeds. `scripts/evalplus.py` scores test programs
+  and training sets on MBPP+'s extra tests (224 test and 97 train problems are
+  covered), and LiveCodeBench scores A, D and the chosen rounds. All tables are
+  in `results/final/report.md`.

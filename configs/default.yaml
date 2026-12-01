@@ -40,6 +40,29 @@ fixes:
   learning_rates: [5.0e-4, 1.0e-4]
   repeat_seeds: [1, 2]      # extra training seeds for the final comparison
 
+# Final experiments (notebooks/final_experiments_colab.ipynb). Rounds of B and
+# C with the chosen fix (32 samples, 1 example per problem greedy already
+# solves, lr 5e-4). Round k samples from round k-1's model (round 1 from the
+# base model) and trains a new LoRA from the base model. The round to report
+# for each run is chosen on heldout, before test is looked at.
+rounds:
+  n_rounds: 3
+  sample_k: 32
+  solved_cap: 1
+  learning_rate: 5.0e-4
+  runs:                     # run -> filter: B keeps passing samples, C keeps all
+    B: pass
+    C: none
+  repeat_seeds: [1, 2]      # extra training seeds for the chosen rounds and D
+
+# MBPP+ (EvalPlus): many more tests for the MBPP problems it covers, to catch
+# programs that only pass our 3 weak tests. Used for scoring only.
+evalplus:
+  dataset: evalplus/mbppplus
+  revision: b2d74c91837c3f2a20c1299ae98133cbe7cfa077
+  timeout_s: 20             # CPU seconds for all of a problem's extra tests
+  memory_mb: 2048
+
 # LoRA fine-tuning. Every run starts from the base model above. Tune
 # learning_rate and epochs on heldout with Run D (task 18), then use the
 # same values for B and C so the runs differ only in their data.
