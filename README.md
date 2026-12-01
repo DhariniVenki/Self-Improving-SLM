@@ -158,5 +158,5 @@ test later). `--output-dir` writes somewhere else instead, such as Drive.
   chosen on heldout (`scripts/final_report.py select`), then the chosen rounds
   and D get 2 more training seeds. `scripts/evalplus.py` scores test programs
   and training sets on MBPP+'s extra tests (224 test and 97 train problems are
-  covered), and LiveCodeBench scores A, D and the chosen rounds. All tables are
+  covered), and LiveCodeBench scores A, D and every round. All tables are
   in `results/final/report.md`.

@@ -90,20 +90,24 @@ def rounds_table(cfg: dict, root: Path) -> tuple[list[dict], list[str]]:
         if plus:
             row["test_plus_pass_rate"] = plus["plus_pass_rate"]
             row["test_base_pass_rate_on_plus"] = plus["base_pass_rate"]
+        lcb = read_json(root / name / "livecodebench" / "greedy" / "summary.json")
+        if lcb:
+            row["livecodebench_pass@1"] = lcb["pass@1"]
         rows.append(row)
 
     lines = ["### Rounds (seed 0)", "",
              "Round 0 is the base model. Train columns: the model's own 32 samples per training problem, "
              "which become the next round's data. Data columns: the training set of this round.", "",
              "| Model | Examples | Data not passing | Data wrong by MBPP+ | Train pass@1 | Train pass@32 "
-             "| Solved | Distinct per solved | Heldout | Test | Test MBPP+ |",
-             "|---|---|---|---|---|---|---|---|---|---|---|"]
+             "| Solved | Distinct per solved | Heldout | Test | Test MBPP+ | LiveCodeBench |",
+             "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         lines.append(f"| {r['name']} | {r.get('n_examples', '-')} | {pct(r.get('share_not_passing'))} "
                      f"| {pct(r.get('data_false_positive_share'))} | {pct(r.get('train_sample_pass1'))} "
                      f"| {pct(r.get('train_pass_at_k'))} | {r.get('problems_solved', '-')} "
                      f"| {r.get('distinct_passing_per_solved_problem', 0):.2f} | {pct(r.get('heldout_pass@1'))} "
-                     f"| {pct(r.get('test_pass@1'))} | {pct(r.get('test_plus_pass_rate'))} |")
+                     f"| {pct(r.get('test_pass@1'))} | {pct(r.get('test_plus_pass_rate'))} "
+                     f"| {pct(r.get('livecodebench_pass@1'))} |")
     return rows, lines + [""]
 
 
