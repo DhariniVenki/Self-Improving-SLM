@@ -1,0 +1,839 @@
+{
+  "selection": {
+    "chosen": {
+      "B": "B_r1",
+      "C": "C_r2"
+    },
+    "heldout": {
+      "B": {
+        "B_r1": 0.49333333333333335,
+        "B_r2": 0.4666666666666667,
+        "B_r3": 0.46
+      },
+      "C": {
+        "C_r1": 0.4,
+        "C_r2": 0.4266666666666667,
+        "C_r3": 0.38666666666666666
+      }
+    },
+    "context": {
+      "A": 0.48,
+      "D": 0.44666666666666666
+    }
+  },
+  "groups": {
+    "A": [
+      "A",
+      "A_repeat1",
+      "A_repeat2"
+    ],
+    "D": [
+      "D",
+      "D_seed1",
+      "D_seed2"
+    ],
+    "B": [
+      "B_r1",
+      "B_r1_seed1",
+      "B_r1_seed2"
+    ],
+    "C": [
+      "C_r2",
+      "C_r2_seed1",
+      "C_r2_seed2"
+    ]
+  },
+  "rounds": [
+    {
+      "run": "A",
+      "round": 0,
+      "name": "A",
+      "train_sample_pass1": 0.3161823248407643,
+      "train_pass_at_k": 0.678343949044586,
+      "samples_per_problem": 32,
+      "problems": 314,
+      "problems_solved": 213,
+      "distinct_passing_per_solved_problem": 9.23943661971831,
+      "distinct_passing_total": 1968,
+      "heldout_pass@1": 0.48,
+      "heldout_shown_pass_hidden_fail": 12,
+      "test_pass@1": 0.336,
+      "test_shown_pass_hidden_fail": 37,
+      "test_plus_pass_rate": 0.34841628959276016,
+      "test_base_pass_rate_on_plus": 0.4298642533936652,
+      "livecodebench_pass@1": 0.0029498525073746312
+    },
+    {
+      "run": "B",
+      "round": 1,
+      "name": "B_r1",
+      "n_examples": 400,
+      "problems_with_examples": 213,
+      "share_not_passing": 0.0,
+      "data_false_positive_share": 0.30158730158730157,
+      "data_plus_correct_share": 0.6984126984126984,
+      "train_sample_pass1": 0.5055732484076433,
+      "train_pass_at_k": 0.7165605095541401,
+      "samples_per_problem": 32,
+      "problems": 314,
+      "problems_solved": 225,
+      "distinct_passing_per_solved_problem": 7.6,
+      "distinct_passing_total": 1710,
+      "heldout_pass@1": 0.49333333333333335,
+      "heldout_shown_pass_hidden_fail": 9,
+      "test_pass@1": 0.348,
+      "test_shown_pass_hidden_fail": 42,
+      "test_plus_pass_rate": 0.36199095022624433,
+      "test_base_pass_rate_on_plus": 0.43891402714932126,
+      "livecodebench_pass@1": 0.014749262536873156
+    },
+    {
+      "run": "B",
+      "round": 2,
+      "name": "B_r2",
+      "n_examples": 345,
+      "problems_with_examples": 225,
+      "share_not_passing": 0.0,
+      "data_false_positive_share": 0.34513274336283184,
+      "data_plus_correct_share": 0.6548672566371682,
+      "train_sample_pass1": 0.5908638535031847,
+      "train_pass_at_k": 0.7261146496815286,
+      "samples_per_problem": 32,
+      "problems": 314,
+      "problems_solved": 228,
+      "distinct_passing_per_solved_problem": 4.907894736842105,
+      "distinct_passing_total": 1119,
+      "heldout_pass@1": 0.4666666666666667,
+      "heldout_shown_pass_hidden_fail": 7,
+      "test_pass@1": 0.36,
+      "test_shown_pass_hidden_fail": 32,
+      "test_plus_pass_rate": 0.3755656108597285,
+      "test_base_pass_rate_on_plus": 0.45248868778280543,
+      "livecodebench_pass@1": 0.02654867256637168
+    },
+    {
+      "run": "B",
+      "round": 3,
+      "name": "B_r3",
+      "n_examples": 274,
+      "problems_with_examples": 228,
+      "share_not_passing": 0.0,
+      "data_false_positive_share": 0.21978021978021978,
+      "data_plus_correct_share": 0.7802197802197802,
+      "train_sample_pass1": 0.6146496815286624,
+      "train_pass_at_k": 0.7292993630573248,
+      "samples_per_problem": 32,
+      "problems": 314,
+      "problems_solved": 229,
+      "distinct_passing_per_solved_problem": 4.008733624454148,
+      "distinct_passing_total": 918,
+      "heldout_pass@1": 0.46,
+      "heldout_shown_pass_hidden_fail": 7,
+      "test_pass@1": 0.372,
+      "test_shown_pass_hidden_fail": 27,
+      "test_plus_pass_rate": 0.3755656108597285,
+      "test_base_pass_rate_on_plus": 0.4434389140271493,
+      "livecodebench_pass@1": 0.02654867256637168
+    },
+    {
+      "run": "C",
+      "round": 1,
+      "name": "C_r1",
+      "n_examples": 938,
+      "problems_with_examples": 314,
+      "share_not_passing": 0.8315565031982942,
+      "data_false_positive_share": 0.19607843137254902,
+      "data_plus_correct_share": 0.1626984126984127,
+      "train_sample_pass1": 0.3339968152866242,
+      "train_pass_at_k": 0.5923566878980892,
+      "samples_per_problem": 32,
+      "problems": 314,
+      "problems_solved": 186,
+      "distinct_passing_per_solved_problem": 6.521505376344086,
+      "distinct_passing_total": 1213,
+      "heldout_pass@1": 0.4,
+      "heldout_shown_pass_hidden_fail": 10,
+      "test_pass@1": 0.326,
+      "test_shown_pass_hidden_fail": 43,
+      "test_plus_pass_rate": 0.3393665158371041,
+      "test_base_pass_rate_on_plus": 0.4117647058823529,
+      "livecodebench_pass@1": 0.008849557522123894
+    },
+    {
+      "run": "C",
+      "round": 2,
+      "name": "C_r2",
+      "n_examples": 944,
+      "problems_with_examples": 314,
+      "share_not_passing": 0.8273305084745762,
+      "data_false_positive_share": 0.22950819672131148,
+      "data_plus_correct_share": 0.1760299625468165,
+      "train_sample_pass1": 0.3374800955414013,
+      "train_pass_at_k": 0.535031847133758,
+      "samples_per_problem": 32,
+      "problems": 314,
+      "problems_solved": 168,
+      "distinct_passing_per_solved_problem": 5.565476190476191,
+      "distinct_passing_total": 935,
+      "heldout_pass@1": 0.4266666666666667,
+      "heldout_shown_pass_hidden_fail": 9,
+      "test_pass@1": 0.298,
+      "test_shown_pass_hidden_fail": 39,
+      "test_plus_pass_rate": 0.31221719457013575,
+      "test_base_pass_rate_on_plus": 0.38461538461538464,
+      "livecodebench_pass@1": 0.02654867256637168
+    },
+    {
+      "run": "C",
+      "round": 3,
+      "name": "C_r3",
+      "n_examples": 916,
+      "problems_with_examples": 314,
+      "share_not_passing": 0.8449781659388647,
+      "data_false_positive_share": 0.2708333333333333,
+      "data_plus_correct_share": 0.1394422310756972,
+      "train_sample_pass1": 0.31299761146496813,
+      "train_pass_at_k": 0.4554140127388535,
+      "samples_per_problem": 32,
+      "problems": 314,
+      "problems_solved": 143,
+      "distinct_passing_per_solved_problem": 4.496503496503497,
+      "distinct_passing_total": 643,
+      "heldout_pass@1": 0.38666666666666666,
+      "heldout_shown_pass_hidden_fail": 13,
+      "test_pass@1": 0.306,
+      "test_shown_pass_hidden_fail": 38,
+      "test_plus_pass_rate": 0.3076923076923077,
+      "test_base_pass_rate_on_plus": 0.38461538461538464,
+      "livecodebench_pass@1": 0.02064896755162242
+    }
+  ],
+  "comparisons": {
+    "test": {
+      "scores": {
+        "A": [
+          0.336,
+          0.33,
+          0.328
+        ],
+        "D": [
+          0.372,
+          0.364,
+          0.374
+        ],
+        "B": [
+          0.348,
+          0.35,
+          0.338
+        ],
+        "C": [
+          0.298,
+          0.312,
+          0.314
+        ]
+      },
+      "mean": {
+        "A": 0.3313333333333333,
+        "D": 0.36999999999999994,
+        "B": 0.3453333333333333,
+        "C": 0.308
+      },
+      "comparisons": [
+        {
+          "first": "A",
+          "second": "B",
+          "n_problems": 500,
+          "difference": 0.013999999999999997,
+          "ci95": [
+            -0.011333333333333338,
+            0.03933333333333333
+          ],
+          "n_boot": 10000,
+          "mcnemar_by_repeat": [
+            {
+              "n_problems": 500,
+              "both_pass": 139,
+              "neither_pass": 297,
+              "only_first": 29,
+              "only_second": 35,
+              "p_value": 0.5323087760278421,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 500,
+              "both_pass": 141,
+              "neither_pass": 301,
+              "only_first": 24,
+              "only_second": 34,
+              "p_value": 0.2370471147627195,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 500,
+              "both_pass": 134,
+              "neither_pass": 301,
+              "only_first": 30,
+              "only_second": 35,
+              "p_value": 0.620144765081303,
+              "p_value_holm": 1.0
+            }
+          ]
+        },
+        {
+          "first": "A",
+          "second": "C",
+          "n_problems": 500,
+          "difference": -0.023333333333333334,
+          "ci95": [
+            -0.04933333333333333,
+            0.0019999999999999966
+          ],
+          "n_boot": 10000,
+          "mcnemar_by_repeat": [
+            {
+              "n_problems": 500,
+              "both_pass": 129,
+              "neither_pass": 312,
+              "only_first": 39,
+              "only_second": 20,
+              "p_value": 0.018337087779101986,
+              "p_value_holm": 0.2567192289074278
+            },
+            {
+              "n_problems": 500,
+              "both_pass": 134,
+              "neither_pass": 313,
+              "only_first": 31,
+              "only_second": 22,
+              "p_value": 0.27167916606550335,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 500,
+              "both_pass": 129,
+              "neither_pass": 308,
+              "only_first": 35,
+              "only_second": 28,
+              "p_value": 0.4499625362902225,
+              "p_value_holm": 1.0
+            }
+          ]
+        },
+        {
+          "first": "A",
+          "second": "D",
+          "n_problems": 500,
+          "difference": 0.038666666666666655,
+          "ci95": [
+            0.003999999999999993,
+            0.074
+          ],
+          "n_boot": 10000,
+          "mcnemar_by_repeat": [
+            {
+              "n_problems": 500,
+              "both_pass": 119,
+              "neither_pass": 265,
+              "only_first": 49,
+              "only_second": 67,
+              "p_value": 0.11408316540850243,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 500,
+              "both_pass": 121,
+              "neither_pass": 274,
+              "only_first": 44,
+              "only_second": 61,
+              "p_value": 0.11799998150585828,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 500,
+              "both_pass": 124,
+              "neither_pass": 273,
+              "only_first": 40,
+              "only_second": 63,
+              "p_value": 0.029682214631626732,
+              "p_value_holm": 0.3858687902111475
+            }
+          ]
+        },
+        {
+          "first": "C",
+          "second": "B",
+          "n_problems": 500,
+          "difference": 0.037333333333333336,
+          "ci95": [
+            0.012,
+            0.062
+          ],
+          "n_boot": 10000,
+          "mcnemar_by_repeat": [
+            {
+              "n_problems": 500,
+              "both_pass": 128,
+              "neither_pass": 305,
+              "only_first": 21,
+              "only_second": 46,
+              "p_value": 0.003065317669608741,
+              "p_value_holm": 0.045979765044131114
+            },
+            {
+              "n_problems": 500,
+              "both_pass": 128,
+              "neither_pass": 297,
+              "only_first": 28,
+              "only_second": 47,
+              "p_value": 0.03695490402736831,
+              "p_value_holm": 0.44345884832841975
+            },
+            {
+              "n_problems": 500,
+              "both_pass": 128,
+              "neither_pass": 302,
+              "only_first": 29,
+              "only_second": 41,
+              "p_value": 0.18821620302302766,
+              "p_value_holm": 1.0
+            }
+          ]
+        },
+        {
+          "first": "D",
+          "second": "B",
+          "n_problems": 500,
+          "difference": -0.024666666666666663,
+          "ci95": [
+            -0.058,
+            0.008666666666666668
+          ],
+          "n_boot": 10000,
+          "mcnemar_by_repeat": [
+            {
+              "n_problems": 500,
+              "both_pass": 121,
+              "neither_pass": 261,
+              "only_first": 65,
+              "only_second": 53,
+              "p_value": 0.3112309933213218,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 500,
+              "both_pass": 123,
+              "neither_pass": 266,
+              "only_first": 59,
+              "only_second": 52,
+              "p_value": 0.5692202278035747,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 500,
+              "both_pass": 125,
+              "neither_pass": 269,
+              "only_first": 62,
+              "only_second": 44,
+              "p_value": 0.09824250442243802,
+              "p_value_holm": 1.0
+            }
+          ]
+        }
+      ],
+      "gain_recovered_B": 0.36206896551724205,
+      "status_shares": {
+        "A": {
+          "pass": 0.3313333333333333,
+          "no_code": 0.0,
+          "syntax": 0.0013333333333333333,
+          "runtime": 0.11,
+          "wrong_answer": 0.5533333333333333,
+          "timeout": 0.004
+        },
+        "D": {
+          "pass": 0.36999999999999994,
+          "no_code": 0.0,
+          "syntax": 0.005333333333333333,
+          "runtime": 0.09133333333333334,
+          "wrong_answer": 0.5286666666666667,
+          "timeout": 0.004666666666666667
+        },
+        "B": {
+          "pass": 0.3453333333333333,
+          "no_code": 0.0,
+          "syntax": 0.008666666666666668,
+          "runtime": 0.08866666666666667,
+          "wrong_answer": 0.556,
+          "timeout": 0.0013333333333333333
+        },
+        "C": {
+          "pass": 0.308,
+          "no_code": 0.0,
+          "syntax": 0.002,
+          "runtime": 0.11733333333333333,
+          "wrong_answer": 0.568,
+          "timeout": 0.004666666666666667
+        }
+      }
+    },
+    "heldout": {
+      "scores": {
+        "A": [
+          0.48,
+          0.47333333333333333,
+          0.48
+        ],
+        "D": [
+          0.44666666666666666,
+          0.42,
+          0.46
+        ],
+        "B": [
+          0.49333333333333335,
+          0.48,
+          0.48
+        ],
+        "C": [
+          0.4266666666666667,
+          0.4066666666666667,
+          0.43333333333333335
+        ]
+      },
+      "mean": {
+        "A": 0.4777777777777778,
+        "D": 0.44222222222222224,
+        "B": 0.48444444444444446,
+        "C": 0.4222222222222222
+      },
+      "comparisons": [
+        {
+          "first": "A",
+          "second": "B",
+          "n_problems": 150,
+          "difference": 0.006666666666666664,
+          "ci95": [
+            -0.03555555555555556,
+            0.05111111111111111
+          ],
+          "n_boot": 10000,
+          "mcnemar_by_repeat": [
+            {
+              "n_problems": 150,
+              "both_pass": 65,
+              "neither_pass": 69,
+              "only_first": 7,
+              "only_second": 9,
+              "p_value": 0.803619384765625,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 150,
+              "both_pass": 64,
+              "neither_pass": 71,
+              "only_first": 7,
+              "only_second": 8,
+              "p_value": 1.0,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 150,
+              "both_pass": 65,
+              "neither_pass": 71,
+              "only_first": 7,
+              "only_second": 7,
+              "p_value": 1.0,
+              "p_value_holm": 1.0
+            }
+          ]
+        },
+        {
+          "first": "A",
+          "second": "C",
+          "n_problems": 150,
+          "difference": -0.05555555555555556,
+          "ci95": [
+            -0.10444444444444445,
+            -0.008888888888888892
+          ],
+          "n_boot": 10000,
+          "mcnemar_by_repeat": [
+            {
+              "n_problems": 150,
+              "both_pass": 60,
+              "neither_pass": 74,
+              "only_first": 12,
+              "only_second": 4,
+              "p_value": 0.076812744140625,
+              "p_value_holm": 0.9217529296875
+            },
+            {
+              "n_problems": 150,
+              "both_pass": 56,
+              "neither_pass": 74,
+              "only_first": 15,
+              "only_second": 5,
+              "p_value": 0.04138946533203125,
+              "p_value_holm": 0.6208419799804688
+            },
+            {
+              "n_problems": 150,
+              "both_pass": 58,
+              "neither_pass": 71,
+              "only_first": 14,
+              "only_second": 7,
+              "p_value": 0.18924713134765625,
+              "p_value_holm": 1.0
+            }
+          ]
+        },
+        {
+          "first": "A",
+          "second": "D",
+          "n_problems": 150,
+          "difference": -0.03555555555555556,
+          "ci95": [
+            -0.09777777777777778,
+            0.02444444444444444
+          ],
+          "n_boot": 10000,
+          "mcnemar_by_repeat": [
+            {
+              "n_problems": 150,
+              "both_pass": 56,
+              "neither_pass": 67,
+              "only_first": 16,
+              "only_second": 11,
+              "p_value": 0.44206833839416504,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 150,
+              "both_pass": 55,
+              "neither_pass": 71,
+              "only_first": 16,
+              "only_second": 8,
+              "p_value": 0.15158963203430176,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 150,
+              "both_pass": 55,
+              "neither_pass": 64,
+              "only_first": 17,
+              "only_second": 14,
+              "p_value": 0.720100131817162,
+              "p_value_holm": 1.0
+            }
+          ]
+        },
+        {
+          "first": "C",
+          "second": "B",
+          "n_problems": 150,
+          "difference": 0.06222222222222223,
+          "ci95": [
+            0.011111111111111115,
+            0.11777777777777779
+          ],
+          "n_boot": 10000,
+          "mcnemar_by_repeat": [
+            {
+              "n_problems": 150,
+              "both_pass": 57,
+              "neither_pass": 69,
+              "only_first": 7,
+              "only_second": 17,
+              "p_value": 0.06391465663909912,
+              "p_value_holm": 0.8308905363082886
+            },
+            {
+              "n_problems": 150,
+              "both_pass": 53,
+              "neither_pass": 70,
+              "only_first": 8,
+              "only_second": 19,
+              "p_value": 0.052238985896110535,
+              "p_value_holm": 0.7313458025455475
+            },
+            {
+              "n_problems": 150,
+              "both_pass": 58,
+              "neither_pass": 71,
+              "only_first": 7,
+              "only_second": 14,
+              "p_value": 0.18924713134765625,
+              "p_value_holm": 1.0
+            }
+          ]
+        },
+        {
+          "first": "D",
+          "second": "B",
+          "n_problems": 150,
+          "difference": 0.042222222222222223,
+          "ci95": [
+            -0.02,
+            0.10666666666666667
+          ],
+          "n_boot": 10000,
+          "mcnemar_by_repeat": [
+            {
+              "n_problems": 150,
+              "both_pass": 55,
+              "neither_pass": 64,
+              "only_first": 12,
+              "only_second": 19,
+              "p_value": 0.28104151505976915,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 150,
+              "both_pass": 53,
+              "neither_pass": 68,
+              "only_first": 10,
+              "only_second": 19,
+              "p_value": 0.13604594767093658,
+              "p_value_holm": 1.0
+            },
+            {
+              "n_problems": 150,
+              "both_pass": 53,
+              "neither_pass": 62,
+              "only_first": 16,
+              "only_second": 19,
+              "p_value": 0.7358788008568808,
+              "p_value_holm": 1.0
+            }
+          ]
+        }
+      ],
+      "gain_recovered_B": null,
+      "status_shares": {
+        "A": {
+          "pass": 0.4777777777777778,
+          "no_code": 0.0,
+          "syntax": 0.0,
+          "runtime": 0.08,
+          "wrong_answer": 0.44222222222222224,
+          "timeout": 0.0
+        },
+        "D": {
+          "pass": 0.44222222222222224,
+          "no_code": 0.0,
+          "syntax": 0.006666666666666667,
+          "runtime": 0.06,
+          "wrong_answer": 0.49111111111111105,
+          "timeout": 0.0
+        },
+        "B": {
+          "pass": 0.48444444444444446,
+          "no_code": 0.0,
+          "syntax": 0.0022222222222222222,
+          "runtime": 0.07555555555555556,
+          "wrong_answer": 0.43555555555555553,
+          "timeout": 0.0022222222222222222
+        },
+        "C": {
+          "pass": 0.4222222222222222,
+          "no_code": 0.0,
+          "syntax": 0.0,
+          "runtime": 0.05777777777777778,
+          "wrong_answer": 0.52,
+          "timeout": 0.0
+        }
+      }
+    }
+  },
+  "evalplus": {
+    "A": {
+      "base_pass_rate": 0.4268476621417798,
+      "plus_pass_rate": 0.34389140271493207,
+      "base_pass_plus_fail": 18.333333333333332,
+      "false_positive_share": 0.19434069043576685,
+      "n_problems": 221
+    },
+    "D": {
+      "base_pass_rate": 0.45248868778280543,
+      "plus_pass_rate": 0.34539969834087475,
+      "base_pass_plus_fail": 23.666666666666668,
+      "false_positive_share": 0.23681079638341174,
+      "n_problems": 221
+    },
+    "B": {
+      "base_pass_rate": 0.4238310708898944,
+      "plus_pass_rate": 0.3514328808446456,
+      "base_pass_plus_fail": 16.0,
+      "false_positive_share": 0.17050282372211079,
+      "n_problems": 221
+    },
+    "C": {
+      "base_pass_rate": 0.39969834087481143,
+      "plus_pass_rate": 0.32277526395173456,
+      "base_pass_plus_fail": 17.0,
+      "false_positive_share": 0.1923747276688453,
+      "n_problems": 221
+    }
+  },
+  "livecodebench": {
+    "A": {
+      "pass@1": 0.0029498525073746312,
+      "n_problems": 339,
+      "by_difficulty": {
+        "easy": 0.011904761904761904,
+        "hard": 0.0,
+        "medium": 0.0
+      }
+    },
+    "D": {
+      "pass@1": 0.014749262536873156,
+      "n_problems": 339,
+      "by_difficulty": {
+        "easy": 0.05952380952380952,
+        "hard": 0.0,
+        "medium": 0.0
+      },
+      "mcnemar_vs_A": {
+        "n_problems": 339,
+        "both_pass": 1,
+        "neither_pass": 334,
+        "only_first": 0,
+        "only_second": 4,
+        "p_value": 0.125
+      }
+    },
+    "B": {
+      "pass@1": 0.014749262536873156,
+      "n_problems": 339,
+      "by_difficulty": {
+        "easy": 0.05952380952380952,
+        "hard": 0.0,
+        "medium": 0.0
+      },
+      "mcnemar_vs_A": {
+        "n_problems": 339,
+        "both_pass": 1,
+        "neither_pass": 334,
+        "only_first": 0,
+        "only_second": 4,
+        "p_value": 0.125
+      }
+    },
+    "C": {
+      "pass@1": 0.02654867256637168,
+      "n_problems": 339,
+      "by_difficulty": {
+        "easy": 0.09523809523809523,
+        "hard": 0.006622516556291391,
+        "medium": 0.0
+      },
+      "mcnemar_vs_A": {
+        "n_problems": 339,
+        "both_pass": 1,
+        "neither_pass": 330,
+        "only_first": 0,
+        "only_second": 8,
+        "p_value": 0.0078125
+      }
+    }
+  }
+}

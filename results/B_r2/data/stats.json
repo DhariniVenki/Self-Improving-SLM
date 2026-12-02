@@ -1,0 +1,49 @@
+{
+  "source": "B_r1/train/sample32",
+  "filter": "pass",
+  "max_per_problem": 4,
+  "greedy_source": "B_r1/train/greedy",
+  "solved_cap": 1,
+  "n_examples": 345,
+  "n_problems": 314,
+  "problems_with_examples": 225,
+  "problems_without_examples": 89,
+  "examples_per_problem": {
+    "1": 179,
+    "2": 6,
+    "3": 6,
+    "4": 34
+  },
+  "status_counts": {
+    "pass": 345
+  },
+  "share_not_passing": 0.0,
+  "distinct_before_cap_per_problem": {
+    "0": 89,
+    "1": 17,
+    "2": 14,
+    "3": 18,
+    "4": 25,
+    "5": 11,
+    "6": 24,
+    "7": 21,
+    "8": 16,
+    "9": 16,
+    "10": 10,
+    "11": 13,
+    "12": 3,
+    "13": 8,
+    "14": 6,
+    "15": 6,
+    "16": 4,
+    "17": 1,
+    "18": 2,
+    "19": 1,
+    "20": 4,
+    "21": 2,
+    "23": 1,
+    "27": 1,
+    "28": 1
+  },
+  "distinct_before_cap_total": 1710
+}

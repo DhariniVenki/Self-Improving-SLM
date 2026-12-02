@@ -1,0 +1,31 @@
+{
+  "source": "B_r1/test/greedy",
+  "dataset": "evalplus/mbppplus",
+  "revision": "b2d74c91837c3f2a20c1299ae98133cbe7cfa077",
+  "n_programs_in_source": 500,
+  "skipped_mbppplus_ids": [
+    160,
+    166,
+    167,
+    633,
+    763,
+    767,
+    770,
+    777,
+    781,
+    782,
+    797,
+    799,
+    803,
+    804
+  ],
+  "seconds": 43.7,
+  "n_programs": 221,
+  "n_problems": 221,
+  "base_pass": 97,
+  "plus_pass": 80,
+  "base_pass_plus_fail": 17,
+  "base_pass_rate": 0.43891402714932126,
+  "plus_pass_rate": 0.36199095022624433,
+  "false_positive_share": 0.17525773195876287
+}
