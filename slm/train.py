@@ -123,6 +123,8 @@ def train_lora(examples: list[dict], cfg: dict, out_dir: str | Path, learning_ra
         data_seed=cfg["seed"],
         remove_unused_columns=False,
         label_names=["labels"],
+        gradient_checkpointing=bool(t.get("gradient_checkpointing")),
+        gradient_checkpointing_kwargs={"use_reentrant": False},
     )
     trainer = Trainer(model=model, args=args, train_dataset=data,
                       data_collator=Collator(tokenizer.pad_token_id or tokenizer.eos_token_id))
@@ -149,6 +151,7 @@ def train_lora(examples: list[dict], cfg: dict, out_dir: str | Path, learning_ra
         "epochs": epochs,
         **{k: t[k] for k in ("lora_r", "lora_alpha", "lora_dropout", "target_modules",
                              "batch_size", "grad_accum", "max_length", "warmup_ratio")},
+        "gradient_checkpointing": bool(t.get("gradient_checkpointing")),
         "trainable_params": trainable,
         "trainable_share": trainable / total,
         "precision": "bf16" if use_bf16 else "fp16" if use_fp16 else "fp32",

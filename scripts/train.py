@@ -12,6 +12,11 @@ time and peak memory to <output_dir>/<run>/train_info.json. Then evaluate:
 For tuning (task 18), --learning-rate and --epochs override the config:
 
     python scripts/train.py --run D_lr1e-4_ep2 --data-run D --learning-rate 1e-4 --epochs 2
+
+A bigger base model (extra experiments), with a smaller per-step batch:
+
+    python scripts/train.py --run D15 --data-run D --base-model Qwen/Qwen2.5-Coder-1.5B-Instruct \
+        --batch-size 1 --grad-accum 16 --gradient-checkpointing
 """
 import argparse
 import json
@@ -35,12 +40,23 @@ def main():
     ap.add_argument("--learning-rate", type=float, default=None)
     ap.add_argument("--epochs", type=float, default=None)
     ap.add_argument("--seed", type=int, default=None, help="Override the config seed, for repeated runs.")
+    ap.add_argument("--base-model", default=None, help="Override the base model, e.g. Qwen/Qwen2.5-Coder-1.5B-Instruct.")
+    ap.add_argument("--batch-size", type=int, default=None, help="Override train.batch_size (per step).")
+    ap.add_argument("--grad-accum", type=int, default=None, help="Override train.grad_accum.")
+    ap.add_argument("--gradient-checkpointing", action="store_true", help="Trade time for GPU memory.")
     ap.add_argument("--overwrite", action="store_true")
     args = ap.parse_args()
 
     cfg = load_config(args.config, args.output_dir)
     if args.seed is not None:
         cfg["seed"] = args.seed
+    if args.base_model:
+        cfg["model"] = args.base_model
+    for key in ("batch_size", "grad_accum"):
+        if getattr(args, key) is not None:
+            cfg["train"][key] = getattr(args, key)
+    if args.gradient_checkpointing:
+        cfg["train"]["gradient_checkpointing"] = True
     out_root = Path(cfg["output_dir"])
     info_path = out_root / args.run / "train_info.json"
     model_dir = Path(args.model_dir or cfg["model_dir"]) / args.run

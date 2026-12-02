@@ -1,5 +1,6 @@
 import unittest
 
+from slm.analysis import rate_by_task, sign_flip_p
 from slm.evalplus import entry_point, match, programs_from_examples, summarize
 from slm.rounds import all_rounds, choose_round, diversity, repeats, round_run, sample_source, seed_run
 
@@ -73,6 +74,22 @@ class EvalPlusTest(unittest.TestCase):
         s = summarize(recs)
         self.assertEqual((s["base_pass"], s["plus_pass"], s["base_pass_plus_fail"]), (2, 1, 1))
         self.assertAlmostEqual(s["false_positive_share"], 0.5)
+
+
+class SampledTest(unittest.TestCase):
+    def test_rate_by_task(self):
+        recs = [{"task_id": 1, "passed": True}, {"task_id": 1, "passed": False},
+                {"task_id": 2, "passed": False}]
+        self.assertEqual(rate_by_task(recs), {1: 0.5, 2: 0.0})
+
+    def test_sign_flip_p(self):
+        a = [{t: 0.2 for t in range(100)}]
+        better = [{t: 0.6 for t in range(100)}]
+        self.assertLess(sign_flip_p(a, better, n_perm=2000), 0.01)
+        self.assertEqual(sign_flip_p(a, a), 1.0)
+        # Half the problems up, half down by the same amount: no evidence either way.
+        mixed = [{t: 0.4 if t % 2 else 0.0 for t in range(100)}]
+        self.assertGreater(sign_flip_p(a, mixed, n_perm=2000), 0.5)
 
 
 if __name__ == "__main__":

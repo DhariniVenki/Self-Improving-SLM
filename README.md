@@ -160,3 +160,11 @@ test later). `--output-dir` writes somewhere else instead, such as Drive.
   and training sets on MBPP+'s extra tests (224 test and 97 train problems are
   covered), and LiveCodeBench scores A, D and every round. All tables are
   in `results/final/report.md`.
+- **Extra experiments** (`notebooks/extra_experiments_colab.ipynb`), fixed in
+  the config (`sampled_eval:`, `bigger:`) before being run. (1) The final 0.5B
+  models answer each test problem 10 times, for a less noisy pass@1, compared
+  with a paired bootstrap and a sign-flip permutation test. (2) The 1.5B base
+  model of the same family (`A15`) as a yardstick. (3) One round of B, C and D
+  on the 1.5B model (`B15`, `C15`, `D15`, 3 seeds each, per-step batch 1 with
+  16 accumulation steps and gradient checkpointing). Tables in
+  `results/final/extra.md` (`scripts/extra_report.py`).

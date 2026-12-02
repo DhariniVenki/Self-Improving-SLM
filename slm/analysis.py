@@ -182,3 +182,34 @@ def bootstrap(passed: dict[str, dict[int, bool]], pairs: list[tuple[str, str]],
             "resamples_used": len(ratios),
         }
     return out
+
+
+def rate_by_task(records: list[dict]) -> dict[int, float]:
+    """Share of each problem's samples that passed (1.0 or 0.0 for greedy)."""
+    n, passed = Counter(), Counter()
+    for r in records:
+        n[r["task_id"]] += 1
+        passed[r["task_id"]] += bool(r["passed"])
+    return {t: passed[t] / n[t] for t in n}
+
+
+def sign_flip_p(first: list[dict[int, float]], second: list[dict[int, float]],
+                n_perm: int = 10000, seed: int = 0) -> float:
+    """Two-sided paired permutation test on per-problem pass rates.
+
+    Each problem's rate is averaged over repeats, as in group_difference. Under
+    the null that the two runs are exchangeable, each problem's difference is
+    equally likely to have either sign, so signs are flipped at random and
+    the p-value is the share of flips with a mean at least as far from 0.
+    """
+    tasks = sorted(set.intersection(*(set(p) for p in first + second)))
+    rate = lambda runs, t: sum(p[t] for p in runs) / len(runs)
+    diffs = [rate(second, t) - rate(first, t) for t in tasks]
+    nonzero = [d for d in diffs if d != 0]
+    if not nonzero:
+        return 1.0
+    observed = abs(sum(nonzero))
+    rng = random.Random(seed)
+    hits = sum(abs(sum(d if rng.random() < 0.5 else -d for d in nonzero)) >= observed - 1e-12
+               for _ in range(n_perm))
+    return (hits + 1) / (n_perm + 1)
