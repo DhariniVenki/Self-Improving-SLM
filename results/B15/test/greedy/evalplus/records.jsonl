@@ -1,0 +1,221 @@
+{"task_id": 11, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: waorlda, exp: waaorld"}
+{"task_id": 12, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 14, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: "}
+{"task_id": 16, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: Found a match!, exp: True"}
+{"task_id": 17, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 18, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 19, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 20, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: False, exp: True"}
+{"task_id": 56, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 57, "sample_idx": 0, "base_passed": true, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: find_Max_Num() missing 1 required positional argument: 'n'"}
+{"task_id": 58, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 59, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: False, exp: 65"}
+{"task_id": 61, "sample_idx": 0, "base_passed": true, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: count_Substrings() missing 1 required positional argument: 'n'"}
+{"task_id": 62, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 63, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 6, exp: 7"}
+{"task_id": 64, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 65, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 66, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 67, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 16796, exp: 115975"}
+{"task_id": 68, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 69, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: False, exp: True"}
+{"task_id": 70, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: get_equal() missing 1 required positional argument: 'length'"}
+{"task_id": 71, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 72, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 74, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: False, exp: True"}
+{"task_id": 75, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: [(6, 24, 12)], exp: [(6, 24, 12)]"}
+{"task_id": 77, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: True, exp: False"}
+{"task_id": 79, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 80, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 82, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 84, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 55, exp: 6"}
+{"task_id": 85, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 86, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 87, "sample_idx": 0, "base_passed": false, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 88, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 89, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 90, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 91, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 92, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: False, exp: True"}
+{"task_id": 93, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 94, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 95, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 96, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 97, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 98, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 99, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: , exp: -101"}
+{"task_id": 100, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 101, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: kth_element() missing 1 required positional argument: 'k'"}
+{"task_id": 102, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 103, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 3, exp: 4"}
+{"task_id": 104, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 105, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 106, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: (5, 6, 7, 9, 10), exp: (9, 10, 5, 6, 7)"}
+{"task_id": 108, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 109, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 0, exp: 4"}
+{"task_id": 111, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 113, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: False, exp: None"}
+{"task_id": 116, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 118, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: [], exp: ['']"}
+{"task_id": 119, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: search() missing 1 required positional argument: 'n'"}
+{"task_id": 120, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: "}
+{"task_id": 123, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 530, exp: 504"}
+{"task_id": 124, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: "}
+{"task_id": 125, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: find_length() missing 1 required positional argument: 'n'"}
+{"task_id": 126, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: 'int' object is not iterable"}
+{"task_id": 127, "sample_idx": 0, "base_passed": true, "plus_status": "timeout", "plus_passed": false, "plus_error": null}
+{"task_id": 128, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: [], exp: ['python', 'programming', 'language']"}
+{"task_id": 129, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 130, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: (2, 5), exp: 2"}
+{"task_id": 131, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 132, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 133, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 135, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 271, exp: 190"}
+{"task_id": 137, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: "}
+{"task_id": 138, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: True, exp: False"}
+{"task_id": 139, "sample_idx": 0, "base_passed": false, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 140, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: {1, 3, 7}, exp: {1, 3, 4, 5, 7}"}
+{"task_id": 141, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 142, "sample_idx": 0, "base_passed": true, "plus_status": "runtime", "plus_passed": false, "plus_error": "IndexError: list index out of range"}
+{"task_id": 145, "sample_idx": 0, "base_passed": true, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: max_Abs_Diff() missing 1 required positional argument: 'n'"}
+{"task_id": 161, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 162, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 165, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 168, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 170, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 171, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 172, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 222, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 223, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 224, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 226, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 227, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 230, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 232, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 233, "sample_idx": 0, "base_passed": false, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 234, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 235, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 1431655775, exp: 10"}
+{"task_id": 237, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "NameError: name 'check_occurences' is not defined"}
+{"task_id": 238, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 239, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 5, exp: 4"}
+{"task_id": 240, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 242, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 244, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 9, exp: 16"}
+{"task_id": 245, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: max_sum() missing 1 required positional argument: 'n'"}
+{"task_id": 247, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 250, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 251, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 252, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 253, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 255, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: [('Red', 'Red'), ('Red', 'Green'), ('Red', 'Blue'), ('Green', 'Red'), ('Green', 'Green'), ('Green', 'Blue'), ('Blue', 'Red'), ('Blue', 'Green'), ('Blue', 'Blue')], exp: [('Red', 'Red'), ('Red', 'Green'), ('Red', 'Blue'), ('Green', 'Green'), ('Green', 'Blue'), ('Blue', 'Blue')]"}
+{"task_id": 256, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 257, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 259, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: ([(7, 3), (6, 7), (4, 5), (3, 9)], [(2, 9), (1, 10), (1, 3), (1, 1)]), exp: ((6, 7), (4, 9), (2, 9), (7, 10))"}
+{"task_id": 260, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 5, exp: 7"}
+{"task_id": 261, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 262, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 264, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 265, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 266, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 267, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: "}
+{"task_id": 268, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 15, exp: 37"}
+{"task_id": 269, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 270, "sample_idx": 0, "base_passed": true, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: sum_even_and_even_index() missing 1 required positional argument: 'n'"}
+{"task_id": 271, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 272, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 273, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 274, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "NameError: name 'math' is not defined"}
+{"task_id": 276, "sample_idx": 0, "base_passed": false, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 277, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: {'Cierra Vega': 175, 'Alden Cantrell': 180, 'Kierra Gentry': 165, 'Pierre Cox': 190}, exp: {'Cierra Vega': 175, 'Alden Cantrell': 180, 'Pierre Cox': 190}"}
+{"task_id": 278, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 6, exp: 5"}
+{"task_id": 279, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 280, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 281, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 282, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 283, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: True, exp: False"}
+{"task_id": 284, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 285, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: Not matched!, exp: False"}
+{"task_id": 286, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 20, exp: 30"}
+{"task_id": 287, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 290, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 292, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 293, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 294, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: '>' not supported between instances of 'int' and 'str'"}
+{"task_id": 296, "sample_idx": 0, "base_passed": true, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: get_Inv_Count() missing 1 required positional argument: 'n'"}
+{"task_id": 297, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 299, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: ('Juan Whelan', 122), exp: ('Juan Whelan', 212)"}
+{"task_id": 300, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: "}
+{"task_id": 301, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "ValueError: max() arg is an empty sequence"}
+{"task_id": 305, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: None, exp: ('Python', 'PHP')"}
+{"task_id": 306, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 106, exp: 11"}
+{"task_id": 308, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: [60, 45, 32], exp: [60, 54, 50]"}
+{"task_id": 309, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 310, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: ('p', 'y', 't', 'h', 'o', 'n', ' ', '3', '.', '0'), exp: ('p', 'y', 't', 'h', 'o', 'n', '3', '.', '0')"}
+{"task_id": 311, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 10, exp: 14"}
+{"task_id": 312, "sample_idx": 0, "base_passed": false, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 388, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 389, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 390, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 391, "sample_idx": 0, "base_passed": true, "plus_status": "runtime", "plus_passed": false, "plus_error": "IndexError: list index out of range"}
+{"task_id": 392, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 85, exp: 106"}
+{"task_id": 394, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 395, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 397, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 398, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "ValueError: invalid literal for int() with base 10: '['"}
+{"task_id": 404, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 405, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 406, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: Even Parity, exp: False"}
+{"task_id": 409, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 410, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 2.5, exp: 5"}
+{"task_id": 412, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 413, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 414, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 415, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 56, exp: (7, 8)"}
+{"task_id": 418, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 419, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 420, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 421, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: IDis4UTS, exp: ID-is-4-UTS"}
+{"task_id": 422, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 424, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 425, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 426, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 427, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 2026-01-02, exp: 02-01-2026"}
+{"task_id": 428, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 429, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: (5, 2, 3, 3), exp: (0, 0, 2, 1)"}
+{"task_id": 430, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: -0.4166666666666667, exp: -198"}
+{"task_id": 432, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: "}
+{"task_id": 433, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: Yes, entered number is greater than those in the array, exp: False"}
+{"task_id": 435, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 3, exp: 7"}
+{"task_id": 436, "sample_idx": 0, "base_passed": false, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 437, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "ValueError: invalid literal for int() with base 10: 'p'"}
+{"task_id": 439, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 440, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: [(0, 7, 'clearly')], exp: (0, 7, 'clearly')"}
+{"task_id": 441, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 445, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "NameError: name 'tup1' is not defined"}
+{"task_id": 446, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 447, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 448, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: 191, exp: 49"}
+{"task_id": 450, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 451, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: , exp: \n\t"}
+{"task_id": 453, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 454, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: Not matched!, exp: True"}
+{"task_id": 455, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: True, exp: False"}
+{"task_id": 456, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 457, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 458, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 459, "sample_idx": 0, "base_passed": true, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: hi%^%!s&a(m)est%i*ng, exp: hisamesting"}
+{"task_id": 460, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 462, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: [[], ['blue'], ['green'], ['green', 'blue'], ['red'], ['red', 'blue'], ['red', 'green'], ['red', 'green', 'blue'], ['orange'], ['orange', 'blue'], ['orange', 'green'], ['orange', 'green', 'blue'], ['orange', 'red'], ['orange', 'red', 'blue'], ['orange', 'red', 'green'], ['orange"}
+{"task_id": 463, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 465, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 468, "sample_idx": 0, "base_passed": false, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: max_product() missing 1 required positional argument: 'n'"}
+{"task_id": 470, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: (1, 5, 7, 8, 10), exp: (6, 12, 15, 18)"}
+{"task_id": 471, "sample_idx": 0, "base_passed": true, "plus_status": "runtime", "plus_passed": false, "plus_error": "TypeError: find_remainder() missing 1 required positional argument: 'divisor'"}
+{"task_id": 472, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 473, "sample_idx": 0, "base_passed": false, "plus_status": "wrong_answer", "plus_passed": false, "plus_error": "AssertionError: out: {(3, 4)}, exp: {(4, 5), (5, 6), (3, 4)}"}
+{"task_id": 474, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 475, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 476, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 477, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 478, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}
+{"task_id": 479, "sample_idx": 0, "base_passed": true, "plus_status": "pass", "plus_passed": true, "plus_error": null}

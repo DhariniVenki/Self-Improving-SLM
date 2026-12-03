@@ -1,0 +1,35 @@
+{
+  "run": "A15",
+  "model": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+  "split": "test",
+  "split_hash": "79c10e1b4d61",
+  "prompt_version": 2,
+  "mode": "sample10",
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "backend": "vllm",
+  "seconds": 78.1,
+  "n_problems": 500,
+  "samples_per_problem": 10,
+  "n_samples": 5000,
+  "pass@1": 0.49459999999999993,
+  "problems_solved_at_least_once": 368,
+  "status_counts": {
+    "pass": 2473,
+    "no_code": 0,
+    "syntax": 17,
+    "runtime": 367,
+    "wrong_answer": 2127,
+    "timeout": 16
+  },
+  "status_share": {
+    "pass": 0.4946,
+    "no_code": 0.0,
+    "syntax": 0.0034,
+    "runtime": 0.0734,
+    "wrong_answer": 0.4254,
+    "timeout": 0.0032
+  },
+  "shown_pass_hidden_fail": 392,
+  "pass@10": 0.736
+}
