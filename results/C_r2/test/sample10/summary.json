@@ -1,0 +1,35 @@
+{
+  "run": "C_r2",
+  "model": "/var/lib/condor/execute/slot2/dir_2374251/scratch/models/C_r2/merged",
+  "split": "test",
+  "split_hash": "79c10e1b4d61",
+  "prompt_version": 2,
+  "mode": "sample10",
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "backend": "vllm",
+  "seconds": 77.8,
+  "n_problems": 500,
+  "samples_per_problem": 10,
+  "n_samples": 5000,
+  "pass@1": 0.3101999999999999,
+  "problems_solved_at_least_once": 246,
+  "status_counts": {
+    "pass": 1551,
+    "no_code": 0,
+    "syntax": 17,
+    "runtime": 618,
+    "wrong_answer": 2798,
+    "timeout": 16
+  },
+  "status_share": {
+    "pass": 0.3102,
+    "no_code": 0.0,
+    "syntax": 0.0034,
+    "runtime": 0.1236,
+    "wrong_answer": 0.5596,
+    "timeout": 0.0032
+  },
+  "shown_pass_hidden_fail": 362,
+  "pass@10": 0.492
+}

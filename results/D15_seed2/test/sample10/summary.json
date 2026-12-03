@@ -1,0 +1,35 @@
+{
+  "run": "D15_seed2",
+  "model": "/var/lib/condor/execute/slot2/dir_2374251/scratch/models/D15_seed2/merged",
+  "split": "test",
+  "split_hash": "79c10e1b4d61",
+  "prompt_version": 2,
+  "mode": "sample10",
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "backend": "vllm",
+  "seconds": 80.2,
+  "n_problems": 500,
+  "samples_per_problem": 10,
+  "n_samples": 5000,
+  "pass@1": 0.49360000000000015,
+  "problems_solved_at_least_once": 372,
+  "status_counts": {
+    "pass": 2468,
+    "no_code": 0,
+    "syntax": 26,
+    "runtime": 342,
+    "wrong_answer": 2139,
+    "timeout": 25
+  },
+  "status_share": {
+    "pass": 0.4936,
+    "no_code": 0.0,
+    "syntax": 0.0052,
+    "runtime": 0.0684,
+    "wrong_answer": 0.4278,
+    "timeout": 0.005
+  },
+  "shown_pass_hidden_fail": 400,
+  "pass@10": 0.744
+}
