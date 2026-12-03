@@ -1,0 +1,35 @@
+{
+  "run": "C_r2_seed2",
+  "model": "/content/models/C_r2_seed2/merged",
+  "split": "test",
+  "split_hash": "79c10e1b4d61",
+  "prompt_version": 2,
+  "mode": "sample10",
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "backend": "vllm",
+  "seconds": 379.5,
+  "n_problems": 500,
+  "samples_per_problem": 10,
+  "n_samples": 5000,
+  "pass@1": 0.316,
+  "problems_solved_at_least_once": 243,
+  "status_counts": {
+    "pass": 1580,
+    "no_code": 0,
+    "syntax": 12,
+    "runtime": 589,
+    "wrong_answer": 2802,
+    "timeout": 17
+  },
+  "status_share": {
+    "pass": 0.316,
+    "no_code": 0.0,
+    "syntax": 0.0024,
+    "runtime": 0.1178,
+    "wrong_answer": 0.5604,
+    "timeout": 0.0034
+  },
+  "shown_pass_hidden_fail": 359,
+  "pass@10": 0.486
+}

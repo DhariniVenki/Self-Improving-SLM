@@ -1,0 +1,34 @@
+{
+  "run": "B15",
+  "model": "/content/models/B15/merged",
+  "split": "test",
+  "split_hash": "79c10e1b4d61",
+  "prompt_version": 2,
+  "mode": "greedy",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "backend": "vllm",
+  "seconds": 16.8,
+  "n_problems": 500,
+  "samples_per_problem": 1,
+  "n_samples": 500,
+  "pass@1": 0.558,
+  "problems_solved_at_least_once": 279,
+  "status_counts": {
+    "pass": 279,
+    "no_code": 0,
+    "syntax": 0,
+    "runtime": 25,
+    "wrong_answer": 194,
+    "timeout": 2
+  },
+  "status_share": {
+    "pass": 0.558,
+    "no_code": 0.0,
+    "syntax": 0.0,
+    "runtime": 0.05,
+    "wrong_answer": 0.388,
+    "timeout": 0.004
+  },
+  "shown_pass_hidden_fail": 40
+}

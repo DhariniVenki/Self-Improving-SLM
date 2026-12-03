@@ -1,0 +1,31 @@
+{
+  "source": "B15/data",
+  "dataset": "evalplus/mbppplus",
+  "revision": "b2d74c91837c3f2a20c1299ae98133cbe7cfa077",
+  "n_programs_in_source": 482,
+  "skipped_mbppplus_ids": [
+    160,
+    166,
+    167,
+    633,
+    763,
+    767,
+    770,
+    777,
+    781,
+    782,
+    797,
+    799,
+    803,
+    804
+  ],
+  "seconds": 25.8,
+  "n_programs": 147,
+  "n_problems": 78,
+  "base_pass": 147,
+  "plus_pass": 96,
+  "base_pass_plus_fail": 51,
+  "base_pass_rate": 1.0,
+  "plus_pass_rate": 0.6530612244897959,
+  "false_positive_share": 0.3469387755102041
+}
